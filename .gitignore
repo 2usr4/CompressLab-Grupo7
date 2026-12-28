@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+build/
+dist/
+portable/
+
+# Material académico local con datos de los integrantes
+*.pdf
+*.ipynb
+*.zip
+docs/generar.py
+docs/escudo.png
+docs/requirements-informe.txt
+docs/Defensa*
+.env

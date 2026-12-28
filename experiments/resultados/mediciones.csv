@@ -1,0 +1,341 @@
+﻿caso,original_B,crc32,metodo,repeticion,orden,flujo_B,comp_ms,rec_ms,exacta,modos
+Repetitivo,1024,fa4d2207,zlib,1,1,30,0.0788,0.0016,True,
+Repetitivo,1024,fa4d2207,LZ77,1,2,308,0.2046,0.0555,True,
+Repetitivo,1024,fa4d2207,Huffman canónico,1,3,322,0.2725,0.2184,True,
+Repetitivo,1024,fa4d2207,Híbrido adaptativo,1,4,30,0.4755,0.1359,True,LZ77 + Huffman
+Repetitivo,1024,fa4d2207,LZ77,2,1,308,0.2154,0.049,True,
+Repetitivo,1024,fa4d2207,Huffman canónico,2,2,322,0.2554,0.3869,True,
+Repetitivo,1024,fa4d2207,Híbrido adaptativo,2,3,30,0.4972,0.0652,True,LZ77 + Huffman
+Repetitivo,1024,fa4d2207,zlib,2,4,30,0.019,0.0022,True,
+Repetitivo,1024,fa4d2207,Huffman canónico,3,1,322,0.2656,0.2101,True,
+Repetitivo,1024,fa4d2207,LZ77,3,2,308,0.182,0.0511,True,
+Repetitivo,1024,fa4d2207,zlib,3,3,30,0.012,0.0013,True,
+Repetitivo,1024,fa4d2207,Híbrido adaptativo,3,4,30,0.4835,0.0933,True,LZ77 + Huffman
+Repetitivo,1024,fa4d2207,Híbrido adaptativo,4,1,30,0.4628,0.0725,True,LZ77 + Huffman
+Repetitivo,1024,fa4d2207,zlib,4,2,30,0.0099,0.0015,True,
+Repetitivo,1024,fa4d2207,Huffman canónico,4,3,322,0.2859,0.2089,True,
+Repetitivo,1024,fa4d2207,LZ77,4,4,308,0.1784,0.0457,True,
+Repetitivo,1024,fa4d2207,Huffman canónico,5,1,322,0.2331,0.2392,True,
+Repetitivo,1024,fa4d2207,Híbrido adaptativo,5,2,30,0.4335,0.0578,True,LZ77 + Huffman
+Repetitivo,1024,fa4d2207,zlib,5,3,30,0.0134,0.0021,True,
+Repetitivo,1024,fa4d2207,LZ77,5,4,308,0.199,0.0551,True,
+Sesgado,1024,bb0d91ce,Híbrido adaptativo,1,1,991,2.2621,0.5104,True,Solo Huffman
+Sesgado,1024,bb0d91ce,zlib,1,2,907,0.1445,0.0157,True,
+Sesgado,1024,bb0d91ce,Huffman canónico,1,3,991,0.7035,0.4258,True,
+Sesgado,1024,bb0d91ce,LZ77,1,4,1103,0.5364,0.0198,True,
+Sesgado,1024,bb0d91ce,zlib,2,1,907,0.1221,0.0131,True,
+Sesgado,1024,bb0d91ce,LZ77,2,2,1103,0.5365,0.0195,True,
+Sesgado,1024,bb0d91ce,Huffman canónico,2,3,991,0.6746,0.4206,True,
+Sesgado,1024,bb0d91ce,Híbrido adaptativo,2,4,991,1.8968,0.4311,True,Solo Huffman
+Sesgado,1024,bb0d91ce,Híbrido adaptativo,3,1,991,2.6158,0.6639,True,Solo Huffman
+Sesgado,1024,bb0d91ce,zlib,3,2,907,0.1623,0.0158,True,
+Sesgado,1024,bb0d91ce,Huffman canónico,3,3,991,0.7186,0.4022,True,
+Sesgado,1024,bb0d91ce,LZ77,3,4,1103,0.5351,0.0191,True,
+Sesgado,1024,bb0d91ce,zlib,4,1,907,0.1306,0.011,True,
+Sesgado,1024,bb0d91ce,Huffman canónico,4,2,991,0.6979,0.4328,True,
+Sesgado,1024,bb0d91ce,Híbrido adaptativo,4,3,991,2.9206,0.5188,True,Solo Huffman
+Sesgado,1024,bb0d91ce,LZ77,4,4,1103,0.6993,0.0251,True,
+Sesgado,1024,bb0d91ce,Huffman canónico,5,1,991,0.9281,0.6718,True,
+Sesgado,1024,bb0d91ce,LZ77,5,2,1103,0.829,0.0275,True,
+Sesgado,1024,bb0d91ce,Híbrido adaptativo,5,3,991,3.3147,0.8037,True,Solo Huffman
+Sesgado,1024,bb0d91ce,zlib,5,4,907,0.2221,0.0226,True,
+Aleatorio,1024,2126189f,zlib,1,1,1035,0.0704,0.0015,True,
+Aleatorio,1024,2126189f,Huffman canónico,1,2,1170,1.0529,0.607,True,
+Aleatorio,1024,2126189f,LZ77,1,3,1037,0.7557,0.0072,True,
+Aleatorio,1024,2126189f,Híbrido adaptativo,1,4,1025,2.9794,0.0022,True,Almacenado
+Aleatorio,1024,2126189f,Híbrido adaptativo,2,1,1025,3.0758,0.0019,True,Almacenado
+Aleatorio,1024,2126189f,Huffman canónico,2,2,1170,1.0351,0.6347,True,
+Aleatorio,1024,2126189f,LZ77,2,3,1037,0.8805,0.0079,True,
+Aleatorio,1024,2126189f,zlib,2,4,1035,0.0848,0.004,True,
+Aleatorio,1024,2126189f,zlib,3,1,1035,0.0536,0.0011,True,
+Aleatorio,1024,2126189f,LZ77,3,2,1037,0.701,0.0046,True,
+Aleatorio,1024,2126189f,Híbrido adaptativo,3,3,1025,2.2188,0.0009,True,Almacenado
+Aleatorio,1024,2126189f,Huffman canónico,3,4,1170,0.7413,0.444,True,
+Aleatorio,1024,2126189f,LZ77,4,1,1037,0.5314,0.0038,True,
+Aleatorio,1024,2126189f,Huffman canónico,4,2,1170,1.0843,0.46,True,
+Aleatorio,1024,2126189f,zlib,4,3,1035,0.1334,0.0029,True,
+Aleatorio,1024,2126189f,Híbrido adaptativo,4,4,1025,2.5227,0.0016,True,Almacenado
+Aleatorio,1024,2126189f,Huffman canónico,5,1,1170,0.6803,0.4432,True,
+Aleatorio,1024,2126189f,Híbrido adaptativo,5,2,1025,1.9459,0.0009,True,Almacenado
+Aleatorio,1024,2126189f,zlib,5,3,1035,0.0728,0.0019,True,
+Aleatorio,1024,2126189f,LZ77,5,4,1037,0.7174,0.0078,True,
+Registros CSV,1024,c243165b,Huffman canónico,1,1,581,0.3396,0.2823,True,
+Registros CSV,1024,c243165b,LZ77,1,2,675,0.3899,0.0584,True,
+Registros CSV,1024,c243165b,Híbrido adaptativo,1,3,280,1.2408,0.1477,True,LZ77 + Huffman
+Registros CSV,1024,c243165b,zlib,1,4,274,0.104,0.0121,True,
+Registros CSV,1024,c243165b,Huffman canónico,2,1,581,0.2884,0.2301,True,
+Registros CSV,1024,c243165b,zlib,2,2,274,0.0744,0.0051,True,
+Registros CSV,1024,c243165b,LZ77,2,3,675,0.3702,0.0564,True,
+Registros CSV,1024,c243165b,Híbrido adaptativo,2,4,280,1.1946,0.1509,True,LZ77 + Huffman
+Registros CSV,1024,c243165b,Híbrido adaptativo,3,1,280,1.2755,0.1636,True,LZ77 + Huffman
+Registros CSV,1024,c243165b,Huffman canónico,3,2,581,0.3153,0.2783,True,
+Registros CSV,1024,c243165b,zlib,3,3,274,0.0249,0.0116,True,
+Registros CSV,1024,c243165b,LZ77,3,4,675,0.4646,0.0722,True,
+Registros CSV,1024,c243165b,LZ77,4,1,675,0.4748,0.0682,True,
+Registros CSV,1024,c243165b,Híbrido adaptativo,4,2,280,1.7026,0.2118,True,LZ77 + Huffman
+Registros CSV,1024,c243165b,zlib,4,3,274,0.0695,0.0183,True,
+Registros CSV,1024,c243165b,Huffman canónico,4,4,581,0.4306,0.3706,True,
+Registros CSV,1024,c243165b,Huffman canónico,5,1,581,0.442,0.3943,True,
+Registros CSV,1024,c243165b,Híbrido adaptativo,5,2,280,1.8819,0.2256,True,LZ77 + Huffman
+Registros CSV,1024,c243165b,zlib,5,3,274,0.1259,0.0091,True,
+Registros CSV,1024,c243165b,LZ77,5,4,675,0.6165,0.1052,True,
+Repetitivo,16384,5439c158,Huffman canónico,1,1,4962,4.227,4.6657,True,
+Repetitivo,16384,5439c158,Híbrido adaptativo,1,2,129,7.988,0.6714,True,LZ77 + Huffman
+Repetitivo,16384,5439c158,LZ77,1,3,4573,3.5386,0.6875,True,
+Repetitivo,16384,5439c158,zlib,1,4,69,0.0652,0.0147,True,
+Repetitivo,16384,5439c158,Híbrido adaptativo,2,1,129,7.3185,0.612,True,LZ77 + Huffman
+Repetitivo,16384,5439c158,Huffman canónico,2,2,4962,3.2392,3.3975,True,
+Repetitivo,16384,5439c158,zlib,2,3,69,0.0891,0.0088,True,
+Repetitivo,16384,5439c158,LZ77,2,4,4573,3.0148,0.751,True,
+Repetitivo,16384,5439c158,LZ77,3,1,4573,3.8767,1.0893,True,
+Repetitivo,16384,5439c158,Huffman canónico,3,2,4962,5.2659,4.9746,True,
+Repetitivo,16384,5439c158,zlib,3,3,69,0.0975,0.013,True,
+Repetitivo,16384,5439c158,Híbrido adaptativo,3,4,129,7.8548,0.5832,True,LZ77 + Huffman
+Repetitivo,16384,5439c158,zlib,4,1,69,0.1053,0.0134,True,
+Repetitivo,16384,5439c158,LZ77,4,2,4573,2.9667,1.0238,True,
+Repetitivo,16384,5439c158,Híbrido adaptativo,4,3,129,9.8827,1.275,True,LZ77 + Huffman
+Repetitivo,16384,5439c158,Huffman canónico,4,4,4962,8.3861,7.1664,True,
+Repetitivo,16384,5439c158,Híbrido adaptativo,5,1,129,12.2015,1.502,True,LZ77 + Huffman
+Repetitivo,16384,5439c158,zlib,5,2,69,0.166,0.0879,True,
+Repetitivo,16384,5439c158,LZ77,5,3,4573,5.7059,1.1676,True,
+Repetitivo,16384,5439c158,Huffman canónico,5,4,4962,3.4431,2.7575,True,
+Sesgado,16384,87db4178,zlib,1,1,13886,0.4438,0.1493,True,
+Sesgado,16384,87db4178,LZ77,1,2,19557,13.1771,0.5884,True,
+Sesgado,16384,87db4178,Híbrido adaptativo,1,3,13696,24.7747,7.7352,True,Solo Huffman
+Sesgado,16384,87db4178,Huffman canónico,1,4,13696,9.7832,6.8267,True,
+Sesgado,16384,87db4178,zlib,2,1,13886,0.4876,0.0674,True,
+Sesgado,16384,87db4178,LZ77,2,2,19557,12.7344,0.9481,True,
+Sesgado,16384,87db4178,Huffman canónico,2,3,13696,8.618,8.3935,True,
+Sesgado,16384,87db4178,Híbrido adaptativo,2,4,13696,47.9961,10.6197,True,Solo Huffman
+Sesgado,16384,87db4178,zlib,3,1,13886,0.9966,0.1455,True,
+Sesgado,16384,87db4178,LZ77,3,2,19557,26.8919,1.1975,True,
+Sesgado,16384,87db4178,Huffman canónico,3,3,13696,6.305,5.6162,True,
+Sesgado,16384,87db4178,Híbrido adaptativo,3,4,13696,51.1884,9.9464,True,Solo Huffman
+Sesgado,16384,87db4178,Huffman canónico,4,1,13696,10.4489,6.9207,True,
+Sesgado,16384,87db4178,LZ77,4,2,19557,25.2693,1.137,True,
+Sesgado,16384,87db4178,Híbrido adaptativo,4,3,13696,40.2411,9.7896,True,Solo Huffman
+Sesgado,16384,87db4178,zlib,4,4,13886,0.8653,0.1217,True,
+Sesgado,16384,87db4178,LZ77,5,1,19557,26.242,1.2766,True,
+Sesgado,16384,87db4178,Huffman canónico,5,2,13696,10.1311,10.6787,True,
+Sesgado,16384,87db4178,Híbrido adaptativo,5,3,13696,51.9731,11.9606,True,Solo Huffman
+Sesgado,16384,87db4178,zlib,5,4,13886,0.9181,0.1274,True,
+Aleatorio,16384,42252ccf,zlib,1,1,16397,0.52,0.0307,True,
+Aleatorio,16384,42252ccf,LZ77,1,2,16470,16.732,0.1032,True,
+Aleatorio,16384,42252ccf,Híbrido adaptativo,1,3,16385,23.5101,0.0043,True,Almacenado
+Aleatorio,16384,42252ccf,Huffman canónico,1,4,16554,4.8635,4.5133,True,
+Aleatorio,16384,42252ccf,zlib,2,1,16397,0.4152,0.0139,True,
+Aleatorio,16384,42252ccf,Híbrido adaptativo,2,2,16385,27.6576,0.0053,True,Almacenado
+Aleatorio,16384,42252ccf,LZ77,2,3,16470,14.4029,0.0649,True,
+Aleatorio,16384,42252ccf,Huffman canónico,2,4,16554,4.4385,4.3782,True,
+Aleatorio,16384,42252ccf,Huffman canónico,3,1,16554,4.6473,4.8279,True,
+Aleatorio,16384,42252ccf,Híbrido adaptativo,3,2,16385,19.0388,0.0049,True,Almacenado
+Aleatorio,16384,42252ccf,zlib,3,3,16397,0.3771,0.0136,True,
+Aleatorio,16384,42252ccf,LZ77,3,4,16470,11.9275,0.0604,True,
+Aleatorio,16384,42252ccf,Híbrido adaptativo,4,1,16385,20.1246,0.0039,True,Almacenado
+Aleatorio,16384,42252ccf,LZ77,4,2,16470,11.26,0.0578,True,
+Aleatorio,16384,42252ccf,Huffman canónico,4,3,16554,4.1363,5.063,True,
+Aleatorio,16384,42252ccf,zlib,4,4,16397,0.4888,0.0114,True,
+Aleatorio,16384,42252ccf,LZ77,5,1,16470,11.4373,0.0579,True,
+Aleatorio,16384,42252ccf,Huffman canónico,5,2,16554,4.775,5.274,True,
+Aleatorio,16384,42252ccf,Híbrido adaptativo,5,3,16385,22.9174,0.0049,True,Almacenado
+Aleatorio,16384,42252ccf,zlib,5,4,16397,0.427,0.0175,True,
+Registros CSV,16384,e3998cd4,LZ77,1,1,9952,17.5155,0.9337,True,
+Registros CSV,16384,e3998cd4,zlib,1,2,3694,0.1997,0.0337,True,
+Registros CSV,16384,e3998cd4,Huffman canónico,1,3,9094,3.3869,3.3454,True,
+Registros CSV,16384,e3998cd4,Híbrido adaptativo,1,4,3663,44.5853,2.0841,True,LZ77 + Huffman
+Registros CSV,16384,e3998cd4,LZ77,2,1,9952,16.3976,0.9682,True,
+Registros CSV,16384,e3998cd4,Huffman canónico,2,2,9094,3.6284,3.4472,True,
+Registros CSV,16384,e3998cd4,zlib,2,3,3694,0.1993,0.0257,True,
+Registros CSV,16384,e3998cd4,Híbrido adaptativo,2,4,3663,46.9218,1.6262,True,LZ77 + Huffman
+Registros CSV,16384,e3998cd4,zlib,3,1,3694,0.1902,0.0253,True,
+Registros CSV,16384,e3998cd4,Huffman canónico,3,2,9094,3.3511,3.3772,True,
+Registros CSV,16384,e3998cd4,Híbrido adaptativo,3,3,3663,69.8895,2.6075,True,LZ77 + Huffman
+Registros CSV,16384,e3998cd4,LZ77,3,4,9952,16.95,0.949,True,
+Registros CSV,16384,e3998cd4,zlib,4,1,3694,0.2465,0.033,True,
+Registros CSV,16384,e3998cd4,Huffman canónico,4,2,9094,3.3484,3.3561,True,
+Registros CSV,16384,e3998cd4,Híbrido adaptativo,4,3,3663,44.5043,1.7223,True,LZ77 + Huffman
+Registros CSV,16384,e3998cd4,LZ77,4,4,9952,18.0768,1.5802,True,
+Registros CSV,16384,e3998cd4,zlib,5,1,3694,0.2901,0.0488,True,
+Registros CSV,16384,e3998cd4,Híbrido adaptativo,5,2,3663,69.0864,1.7584,True,LZ77 + Huffman
+Registros CSV,16384,e3998cd4,LZ77,5,3,9952,15.8027,0.9326,True,
+Registros CSV,16384,e3998cd4,Huffman canónico,5,4,9094,3.7481,3.2781,True,
+Repetitivo,65536,fc58e19b,Huffman canónico,1,1,19810,12.9411,12.9347,True,
+Repetitivo,65536,fc58e19b,Híbrido adaptativo,1,2,437,23.6881,2.5039,True,LZ77 + Huffman
+Repetitivo,65536,fc58e19b,LZ77,1,3,18228,20.6272,3.475,True,
+Repetitivo,65536,fc58e19b,zlib,1,4,163,0.2037,0.0504,True,
+Repetitivo,65536,fc58e19b,zlib,2,1,163,0.0751,0.0089,True,
+Repetitivo,65536,fc58e19b,LZ77,2,2,18228,12.562,3.3767,True,
+Repetitivo,65536,fc58e19b,Huffman canónico,2,3,19810,19.468,13.2915,True,
+Repetitivo,65536,fc58e19b,Híbrido adaptativo,2,4,437,33.3274,2.0797,True,LZ77 + Huffman
+Repetitivo,65536,fc58e19b,Híbrido adaptativo,3,1,437,32.9121,3.8657,True,LZ77 + Huffman
+Repetitivo,65536,fc58e19b,Huffman canónico,3,2,19810,21.9022,17.2488,True,
+Repetitivo,65536,fc58e19b,zlib,3,3,163,0.2431,0.0576,True,
+Repetitivo,65536,fc58e19b,LZ77,3,4,18228,25.3632,6.5693,True,
+Repetitivo,65536,fc58e19b,zlib,4,1,163,0.3554,0.0785,True,
+Repetitivo,65536,fc58e19b,LZ77,4,2,18228,30.3657,7.9404,True,
+Repetitivo,65536,fc58e19b,Híbrido adaptativo,4,3,437,55.2097,5.1829,True,LZ77 + Huffman
+Repetitivo,65536,fc58e19b,Huffman canónico,4,4,19810,16.9297,17.8158,True,
+Repetitivo,65536,fc58e19b,zlib,5,1,163,0.2347,0.0663,True,
+Repetitivo,65536,fc58e19b,Híbrido adaptativo,5,2,437,50.9431,4.9621,True,LZ77 + Huffman
+Repetitivo,65536,fc58e19b,Huffman canónico,5,3,19810,17.2461,12.7168,True,
+Repetitivo,65536,fc58e19b,LZ77,5,4,18228,13.7297,3.191,True,
+Sesgado,65536,4bec2e88,Híbrido adaptativo,1,1,54611,162.5176,15.6807,True,Solo Huffman
+Sesgado,65536,4bec2e88,LZ77,1,2,78292,56.5391,2.2433,True,
+Sesgado,65536,4bec2e88,zlib,1,3,56164,1.4141,0.1803,True,
+Sesgado,65536,4bec2e88,Huffman canónico,1,4,54611,15.5176,17.9001,True,
+Sesgado,65536,4bec2e88,Híbrido adaptativo,2,1,54611,169.0935,22.9774,True,Solo Huffman
+Sesgado,65536,4bec2e88,LZ77,2,2,78292,79.2088,2.3591,True,
+Sesgado,65536,4bec2e88,Huffman canónico,2,3,54611,16.1718,20.1111,True,
+Sesgado,65536,4bec2e88,zlib,2,4,56164,1.4539,0.2011,True,
+Sesgado,65536,4bec2e88,zlib,3,1,56164,1.4376,0.2034,True,
+Sesgado,65536,4bec2e88,Híbrido adaptativo,3,2,54611,103.1951,15.8944,True,Solo Huffman
+Sesgado,65536,4bec2e88,Huffman canónico,3,3,54611,15.2306,16.0204,True,
+Sesgado,65536,4bec2e88,LZ77,3,4,78292,75.8914,4.75,True,
+Sesgado,65536,4bec2e88,zlib,4,1,56164,2.462,0.3445,True,
+Sesgado,65536,4bec2e88,Híbrido adaptativo,4,2,54611,179.514,16.906,True,Solo Huffman
+Sesgado,65536,4bec2e88,Huffman canónico,4,3,54611,19.6831,17.152,True,
+Sesgado,65536,4bec2e88,LZ77,4,4,78292,101.2013,2.883,True,
+Sesgado,65536,4bec2e88,zlib,5,1,56164,2.9928,0.3724,True,
+Sesgado,65536,4bec2e88,Huffman canónico,5,2,54611,18.9249,16.076,True,
+Sesgado,65536,4bec2e88,Híbrido adaptativo,5,3,54611,156.5959,39.8069,True,Solo Huffman
+Sesgado,65536,4bec2e88,LZ77,5,4,78292,113.0142,6.175,True,
+Aleatorio,65536,8ec8a098,zlib,1,1,65564,2.9626,0.0163,True,
+Aleatorio,65536,8ec8a098,Híbrido adaptativo,1,2,65537,114.4957,0.0084,True,Almacenado
+Aleatorio,65536,8ec8a098,LZ77,1,3,65835,44.7424,0.0863,True,
+Aleatorio,65536,8ec8a098,Huffman canónico,1,4,65728,16.7117,24.2539,True,
+Aleatorio,65536,8ec8a098,Híbrido adaptativo,2,1,65537,72.1542,0.0089,True,Almacenado
+Aleatorio,65536,8ec8a098,LZ77,2,2,65835,47.1811,0.109,True,
+Aleatorio,65536,8ec8a098,Huffman canónico,2,3,65728,44.8178,24.6239,True,
+Aleatorio,65536,8ec8a098,zlib,2,4,65564,1.8687,0.0658,True,
+Aleatorio,65536,8ec8a098,Huffman canónico,3,1,65728,22.5639,21.768,True,
+Aleatorio,65536,8ec8a098,Híbrido adaptativo,3,2,65537,67.1969,0.0088,True,Almacenado
+Aleatorio,65536,8ec8a098,zlib,3,3,65564,1.3343,0.0392,True,
+Aleatorio,65536,8ec8a098,LZ77,3,4,65835,46.7676,0.1352,True,
+Aleatorio,65536,8ec8a098,zlib,4,1,65564,1.4016,0.0261,True,
+Aleatorio,65536,8ec8a098,LZ77,4,2,65835,60.0944,0.2402,True,
+Aleatorio,65536,8ec8a098,Híbrido adaptativo,4,3,65537,149.2067,0.0104,True,Almacenado
+Aleatorio,65536,8ec8a098,Huffman canónico,4,4,65728,23.416,36.3047,True,
+Aleatorio,65536,8ec8a098,LZ77,5,1,65835,98.3785,0.2491,True,
+Aleatorio,65536,8ec8a098,Híbrido adaptativo,5,2,65537,135.6745,0.0086,True,Almacenado
+Aleatorio,65536,8ec8a098,Huffman canónico,5,3,65728,14.6292,16.7977,True,
+Aleatorio,65536,8ec8a098,zlib,5,4,65564,1.4057,0.0255,True,
+Registros CSV,65536,ac3fb242,Híbrido adaptativo,1,1,14419,347.1435,16.0615,True,LZ77 + Huffman
+Registros CSV,65536,ac3fb242,zlib,1,2,14980,2.0603,0.2435,True,
+Registros CSV,65536,ac3fb242,LZ77,1,3,39613,120.4619,4.3203,True,
+Registros CSV,65536,ac3fb242,Huffman canónico,1,4,36624,16.3593,17.1367,True,
+Registros CSV,65536,ac3fb242,LZ77,2,1,39613,168.3933,8.5136,True,
+Registros CSV,65536,ac3fb242,zlib,2,2,14980,2.0387,0.2226,True,
+Registros CSV,65536,ac3fb242,Huffman canónico,2,3,36624,24.8344,33.4174,True,
+Registros CSV,65536,ac3fb242,Híbrido adaptativo,2,4,14419,420.1225,15.6248,True,LZ77 + Huffman
+Registros CSV,65536,ac3fb242,LZ77,3,1,39613,98.8321,3.7891,True,
+Registros CSV,65536,ac3fb242,Híbrido adaptativo,3,2,14419,298.5731,6.4866,True,LZ77 + Huffman
+Registros CSV,65536,ac3fb242,Huffman canónico,3,3,36624,19.6532,19.7261,True,
+Registros CSV,65536,ac3fb242,zlib,3,4,14980,1.3865,0.1705,True,
+Registros CSV,65536,ac3fb242,LZ77,4,1,39613,163.1387,10.0151,True,
+Registros CSV,65536,ac3fb242,Híbrido adaptativo,4,2,14419,375.3649,11.0059,True,LZ77 + Huffman
+Registros CSV,65536,ac3fb242,zlib,4,3,14980,1.5163,0.2122,True,
+Registros CSV,65536,ac3fb242,Huffman canónico,4,4,36624,24.0778,34.7556,True,
+Registros CSV,65536,ac3fb242,Híbrido adaptativo,5,1,14419,398.3774,17.5825,True,LZ77 + Huffman
+Registros CSV,65536,ac3fb242,zlib,5,2,14980,2.0692,0.1787,True,
+Registros CSV,65536,ac3fb242,LZ77,5,3,39613,174.7395,7.0671,True,
+Registros CSV,65536,ac3fb242,Huffman canónico,5,4,36624,33.9364,31.4075,True,
+Repetitivo,131072,a90a2587,Huffman canónico,1,1,39620,36.6896,23.4302,True,
+Repetitivo,131072,a90a2587,Híbrido adaptativo,1,2,874,56.0608,5.0834,True,LZ77 + Huffman | LZ77 + Huffman
+Repetitivo,131072,a90a2587,LZ77,1,3,36455,45.2394,11.961500000000001,True,
+Repetitivo,131072,a90a2587,zlib,1,4,325,0.484,0.11879999999999999,True,
+Repetitivo,131072,a90a2587,LZ77,2,1,36455,60.041,11.6892,True,
+Repetitivo,131072,a90a2587,Huffman canónico,2,2,39620,44.6248,45.900499999999994,True,
+Repetitivo,131072,a90a2587,Híbrido adaptativo,2,3,874,56.0052,6.6093,True,LZ77 + Huffman | LZ77 + Huffman
+Repetitivo,131072,a90a2587,zlib,2,4,325,0.3795,0.0827,True,
+Repetitivo,131072,a90a2587,Híbrido adaptativo,3,1,874,66.4806,4.3019,True,LZ77 + Huffman | LZ77 + Huffman
+Repetitivo,131072,a90a2587,zlib,3,2,325,0.20829999999999999,0.0499,True,
+Repetitivo,131072,a90a2587,LZ77,3,3,36455,43.8694,11.772400000000001,True,
+Repetitivo,131072,a90a2587,Huffman canónico,3,4,39620,56.392399999999995,45.403499999999994,True,
+Repetitivo,131072,a90a2587,Huffman canónico,4,1,39620,42.3945,26.5031,True,
+Repetitivo,131072,a90a2587,Híbrido adaptativo,4,2,874,53.2872,4.2478,True,LZ77 + Huffman | LZ77 + Huffman
+Repetitivo,131072,a90a2587,zlib,4,3,325,0.2245,0.0605,True,
+Repetitivo,131072,a90a2587,LZ77,4,4,36455,27.4862,8.1767,True,
+Repetitivo,131072,a90a2587,zlib,5,1,325,0.4063,0.085,True,
+Repetitivo,131072,a90a2587,Híbrido adaptativo,5,2,874,68.5796,7.1714,True,LZ77 + Huffman | LZ77 + Huffman
+Repetitivo,131072,a90a2587,LZ77,5,3,36455,29.9923,6.1894,True,
+Repetitivo,131072,a90a2587,Huffman canónico,5,4,39620,33.107600000000005,40.1416,True,
+Sesgado,131072,9494a4d0,zlib,1,1,112244,8.2541,1.2115,True,
+Sesgado,131072,9494a4d0,Huffman canónico,1,2,109160,73.7612,78.16560000000001,True,
+Sesgado,131072,9494a4d0,Híbrido adaptativo,1,3,109160,366.0268,67.6094,True,Solo Huffman | Solo Huffman
+Sesgado,131072,9494a4d0,LZ77,1,4,157019,163.777,4.7791999999999994,True,
+Sesgado,131072,9494a4d0,Huffman canónico,2,1,109160,48.4892,46.7488,True,
+Sesgado,131072,9494a4d0,zlib,2,2,112244,5.1883,0.6656,True,
+Sesgado,131072,9494a4d0,LZ77,2,3,157019,191.17000000000002,7.5794,True,
+Sesgado,131072,9494a4d0,Híbrido adaptativo,2,4,109160,297.6197,58.2628,True,Solo Huffman | Solo Huffman
+Sesgado,131072,9494a4d0,Huffman canónico,3,1,109160,47.3333,49.1057,True,
+Sesgado,131072,9494a4d0,zlib,3,2,112244,4.089,0.4962,True,
+Sesgado,131072,9494a4d0,Híbrido adaptativo,3,3,109160,363.2273,34.4467,True,Solo Huffman | Solo Huffman
+Sesgado,131072,9494a4d0,LZ77,3,4,157019,133.6375,5.0937,True,
+Sesgado,131072,9494a4d0,Híbrido adaptativo,4,1,109160,227.93619999999999,43.6644,True,Solo Huffman | Solo Huffman
+Sesgado,131072,9494a4d0,Huffman canónico,4,2,109160,47.4075,37.1652,True,
+Sesgado,131072,9494a4d0,LZ77,4,3,157019,180.6249,9.766,True,
+Sesgado,131072,9494a4d0,zlib,4,4,112244,4.2554,0.5404,True,
+Sesgado,131072,9494a4d0,Huffman canónico,5,1,109160,34.574,34.7575,True,
+Sesgado,131072,9494a4d0,Híbrido adaptativo,5,2,109160,306.2323,65.287,True,Solo Huffman | Solo Huffman
+Sesgado,131072,9494a4d0,zlib,5,3,112244,6.3271,0.9154,True,
+Sesgado,131072,9494a4d0,LZ77,5,4,157019,173.9586,9.189800000000002,True,
+Aleatorio,131072,a6fa1ec8,Híbrido adaptativo,1,1,131074,176.6089,0.0199,True,Almacenado | Almacenado
+Aleatorio,131072,a6fa1ec8,zlib,1,2,131128,6.1591000000000005,0.2569,True,
+Aleatorio,131072,a6fa1ec8,Huffman canónico,1,3,131456,61.2607,48.542199999999994,True,
+Aleatorio,131072,a6fa1ec8,LZ77,1,4,131679,180.1351,0.3631,True,
+Aleatorio,131072,a6fa1ec8,Huffman canónico,2,1,131456,31.564500000000002,32.9119,True,
+Aleatorio,131072,a6fa1ec8,LZ77,2,2,131679,138.79160000000002,0.5233,True,
+Aleatorio,131072,a6fa1ec8,Híbrido adaptativo,2,3,131074,302.1523,0.0322,True,Almacenado | Almacenado
+Aleatorio,131072,a6fa1ec8,zlib,2,4,131128,7.596299999999999,0.0848,True,
+Aleatorio,131072,a6fa1ec8,LZ77,3,1,131679,174.45319999999998,0.39980000000000004,True,
+Aleatorio,131072,a6fa1ec8,Huffman canónico,3,2,131456,70.7027,80.1895,True,
+Aleatorio,131072,a6fa1ec8,zlib,3,3,131128,6.894,0.188,True,
+Aleatorio,131072,a6fa1ec8,Híbrido adaptativo,3,4,131074,307.9293,0.0247,True,Almacenado | Almacenado
+Aleatorio,131072,a6fa1ec8,Híbrido adaptativo,4,1,131074,249.7995,0.0208,True,Almacenado | Almacenado
+Aleatorio,131072,a6fa1ec8,zlib,4,2,131128,2.6494999999999997,0.0246,True,
+Aleatorio,131072,a6fa1ec8,Huffman canónico,4,3,131456,47.0197,56.8491,True,
+Aleatorio,131072,a6fa1ec8,LZ77,4,4,131679,203.57299999999998,0.4802,True,
+Aleatorio,131072,a6fa1ec8,LZ77,5,1,131679,146.182,0.3804,True,
+Aleatorio,131072,a6fa1ec8,zlib,5,2,131128,6.291399999999999,0.1451,True,
+Aleatorio,131072,a6fa1ec8,Híbrido adaptativo,5,3,131074,304.9282,0.0502,True,Almacenado | Almacenado
+Aleatorio,131072,a6fa1ec8,Huffman canónico,5,4,131456,64.96610000000001,71.4043,True,
+Registros CSV,131072,8ad3fd78,Huffman canónico,1,1,73529,34.1361,48.1442,True,
+Registros CSV,131072,8ad3fd78,LZ77,1,2,79453,160.8261,8.4928,True,
+Registros CSV,131072,8ad3fd78,Híbrido adaptativo,1,3,28755,527.0867,21.7919,True,LZ77 + Huffman | LZ77 + Huffman
+Registros CSV,131072,8ad3fd78,zlib,1,4,29804,2.775,0.3033,True,
+Registros CSV,131072,8ad3fd78,LZ77,2,1,79453,194.1335,7.9392,True,
+Registros CSV,131072,8ad3fd78,zlib,2,2,29804,1.6179000000000001,0.1797,True,
+Registros CSV,131072,8ad3fd78,Huffman canónico,2,3,73529,46.1498,51.8893,True,
+Registros CSV,131072,8ad3fd78,Híbrido adaptativo,2,4,28755,643.6311000000001,14.4977,True,LZ77 + Huffman | LZ77 + Huffman
+Registros CSV,131072,8ad3fd78,Huffman canónico,3,1,73529,33.550799999999995,33.6804,True,
+Registros CSV,131072,8ad3fd78,zlib,3,2,29804,1.6966999999999999,0.1933,True,
+Registros CSV,131072,8ad3fd78,Híbrido adaptativo,3,3,28755,632.3865000000001,14.5079,True,LZ77 + Huffman | LZ77 + Huffman
+Registros CSV,131072,8ad3fd78,LZ77,3,4,79453,224.81779999999998,13.141499999999999,True,
+Registros CSV,131072,8ad3fd78,Híbrido adaptativo,4,1,28755,783.2898,24.7665,True,LZ77 + Huffman | LZ77 + Huffman
+Registros CSV,131072,8ad3fd78,Huffman canónico,4,2,73529,41.450900000000004,44.480000000000004,True,
+Registros CSV,131072,8ad3fd78,LZ77,4,3,79453,196.6737,8.0846,True,
+Registros CSV,131072,8ad3fd78,zlib,4,4,29804,1.8454,0.21739999999999998,True,
+Registros CSV,131072,8ad3fd78,Huffman canónico,5,1,73529,37.7658,34.1529,True,
+Registros CSV,131072,8ad3fd78,Híbrido adaptativo,5,2,28755,751.4139,16.5578,True,LZ77 + Huffman | LZ77 + Huffman
+Registros CSV,131072,8ad3fd78,LZ77,5,3,79453,267.9366,14.4517,True,
+Registros CSV,131072,8ad3fd78,zlib,5,4,29804,1.6308,0.183,True,
+PDF del curso,306340,f4aa9536,Huffman canónico,1,1,306807,94.9239,91.6316,True,
+PDF del curso,306340,f4aa9536,LZ77,1,2,302915,356.9376,2.1887,True,
+PDF del curso,306340,f4aa9536,Híbrido adaptativo,1,3,297434,550.5688,79.8622,True,LZ77 + Huffman | LZ77 + Huffman | Almacenado | Almacenado | LZ77 + Huffman
+PDF del curso,306340,f4aa9536,zlib,1,4,296993,14.2456,1.1837,True,
+PDF del curso,306340,f4aa9536,LZ77,2,1,302915,358.246,1.7296999999999998,True,
+PDF del curso,306340,f4aa9536,zlib,2,2,296993,11.139100000000001,0.8234000000000001,True,
+PDF del curso,306340,f4aa9536,Híbrido adaptativo,2,3,297434,640.5151,116.6824,True,LZ77 + Huffman | LZ77 + Huffman | Almacenado | Almacenado | LZ77 + Huffman
+PDF del curso,306340,f4aa9536,Huffman canónico,2,4,306807,107.58139999999999,94.9451,True,
+PDF del curso,306340,f4aa9536,zlib,3,1,296993,9.6656,0.6743,True,
+PDF del curso,306340,f4aa9536,LZ77,3,2,302915,399.37010000000004,2.4612,True,
+PDF del curso,306340,f4aa9536,Híbrido adaptativo,3,3,297434,539.9458999999999,79.9855,True,LZ77 + Huffman | LZ77 + Huffman | Almacenado | Almacenado | LZ77 + Huffman
+PDF del curso,306340,f4aa9536,Huffman canónico,3,4,306807,147.0573,150.8527,True,
+PDF del curso,306340,f4aa9536,Híbrido adaptativo,4,1,297434,515.6296,67.4939,True,LZ77 + Huffman | LZ77 + Huffman | Almacenado | Almacenado | LZ77 + Huffman
+PDF del curso,306340,f4aa9536,LZ77,4,2,302915,258.41060000000004,1.5668,True,
+PDF del curso,306340,f4aa9536,zlib,4,3,296993,11.565000000000001,1.2121,True,
+PDF del curso,306340,f4aa9536,Huffman canónico,4,4,306807,129.0506,135.42100000000002,True,
+PDF del curso,306340,f4aa9536,Huffman canónico,5,1,306807,138.23239999999998,159.8784,True,
+PDF del curso,306340,f4aa9536,LZ77,5,2,302915,348.6933,1.6360000000000001,True,
+PDF del curso,306340,f4aa9536,Híbrido adaptativo,5,3,297434,614.0535,91.4238,True,LZ77 + Huffman | LZ77 + Huffman | Almacenado | Almacenado | LZ77 + Huffman
+PDF del curso,306340,f4aa9536,zlib,5,4,296993,6.3475,0.8261,True,
